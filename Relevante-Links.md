@@ -14,6 +14,10 @@ _OSM-XML_ -> [https://wiki.openstreetmap.org/wiki/OSM_XML](https://wiki.openstre
 
 _MQTT_ -> [http://mqtt.org/](http://mqtt.org/)
 
+_Docker_ -> [https://www.docker.com/](https://www.docker.com/)
+
+_Spring_ -> [https://spring.io/](https://spring.io/)
+
 _Eclipse Mosquitto_ -> [https://mosquitto.org/](https://mosquitto.org/)
 
 _Eclipse Mosquitto Docker_ -> [https://hub.docker.com/_/eclipse-mosquitto](https://hub.docker.com/_/eclipse-mosquitto)
