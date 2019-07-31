@@ -3,5 +3,7 @@ OSMP4J ist ein [OpenStreetMap](https://www.openstreetmap.de/)-Daten Preprozessor
 ## Projekt
 Nähere Informationen des Projekts können der in [Info](https://github.com/fherborn/osmp4j/wiki/Info) nachgelesen werden.
 
+## Entscheidungen
+
 ## Links
 Weitere Informationen zu den genutzten Ressourcen können den verlinkten Seiten unter [Relevante Links](https://github.com/fherborn/osmp4j/wiki/Relevante-Links) entnommen werden.
