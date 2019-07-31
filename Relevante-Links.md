@@ -27,4 +27,4 @@ _Eclipse Mosquitto_ -> [https://mosquitto.org/](https://mosquitto.org/)
 _Eclipse Mosquitto Docker_ -> [https://hub.docker.com/_/eclipse-mosquitto](https://hub.docker.com/_/eclipse-mosquitto)
 
 ## Samples
-_Spring Kotlin MQTT_ -> [https://github.com/spring-projects/spring-integration-samples](https://github.com/spring-projects/spring-integration-samples)
+_Spring Kotlin MQTT_ -> [https://github.com/spring-projects/spring-integration-samples/tree/master/basic/mqtt](https://github.com/spring-projects/spring-integration-samples/tree/master/basic/mqtt)
