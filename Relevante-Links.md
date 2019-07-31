@@ -26,6 +26,8 @@ _Eclipse Mosquitto_ -> [https://mosquitto.org/](https://mosquitto.org/)
 
 _Eclipse Mosquitto Docker_ -> [https://hub.docker.com/_/eclipse-mosquitto](https://hub.docker.com/_/eclipse-mosquitto)
 
+_Eclipse Paho Java Client_ -> [https://www.eclipse.org/paho/clients/java/](https://www.eclipse.org/paho/clients/java/)
+
 _Jackson Kotlin_ -> [https://github.com/FasterXML/jackson-module-kotlin](https://github.com/FasterXML/jackson-module-kotlin)
 
 ## Samples
