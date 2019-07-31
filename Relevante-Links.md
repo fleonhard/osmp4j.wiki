@@ -11,3 +11,5 @@ _OSM-Wiki_ -> [https://wiki.openstreetmap.org/wiki/Main_Page](https://wiki.opens
 _OSM-Features_ -> [https://wiki.openstreetmap.org/wiki/DE:Map_Features](https://wiki.openstreetmap.org/wiki/DE:Map_Features)
 
 _OSM-XML_ -> [https://wiki.openstreetmap.org/wiki/OSM_XML](https://wiki.openstreetmap.org/wiki/OSM_XML)
+
+_MQTT_ -> [http://mqtt.org/](http://mqtt.org/)
