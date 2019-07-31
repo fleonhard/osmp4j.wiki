@@ -1,5 +1,5 @@
 # OSM-Daten
-_OSM-Daten_ -> [https://www.openstreetmap.org/export](https://www.openstreetmap.org/export)
+_OSM-Daten Export_ -> [https://www.openstreetmap.org/export](https://www.openstreetmap.org/export)
 
 _OSM-Daten Pakete_ -> [https://download.geofabrik.de/](https://download.geofabrik.de/)
 
