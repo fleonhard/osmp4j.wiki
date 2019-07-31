@@ -34,3 +34,5 @@ _RabbitMQ_ -> [https://www.rabbitmq.com/getstarted.html](https://www.rabbitmq.co
 
 ## Samples
 _Spring Kotlin MQTT_ -> [https://github.com/spring-projects/spring-integration-samples/tree/master/basic/mqtt](https://github.com/spring-projects/spring-integration-samples/tree/master/basic/mqtt)
+
+_Overpass Java_ -> [https://wiki.openstreetmap.org/wiki/Java_Access_Example](https://wiki.openstreetmap.org/wiki/Java_Access_Example)
