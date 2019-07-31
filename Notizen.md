@@ -1,4 +1,5 @@
-Host:
+## Host:
+
 	- Filter
 		- Entgegennehmen der Bounding-Box
 		- Entgegennehmen des Splitcounts (z.B 10)
@@ -14,7 +15,8 @@ Host:
 		- (Selbes Vorgehen für Wege)
 
 
-Agend:
+## Agend:
+
 	- Observen der Queue
 	
 	- Filter	
@@ -26,7 +28,8 @@ Agend:
 		- Pupliziert Ergebnis
 
 
-Schritte des Preprocessing:
+## Schritte des Preprocessing:
+
 	- Relevante Nodes filtern
 		- Kreuzungen 
 		- Start- und Endpunkte von Wegen
