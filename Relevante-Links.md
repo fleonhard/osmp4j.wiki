@@ -6,6 +6,10 @@ _OSM-Daten Pakete_ -> [https://download.geofabrik.de/](https://download.geofabri
 # Dokumentationen
 _Neo4j CSV-Import_ -> [https://neo4j.com/developer/guide-import-csv/](https://neo4j.com/developer/guide-import-csv/)
 
+_Neo4j OGM_ -> [https://neo4j.com/docs/ogm-manual/3.1/](https://neo4j.com/docs/ogm-manual/3.1/)
+
+_Spring Data Neo4j_ -> [https://docs.spring.io/spring-data/neo4j/docs/current/reference/html/](https://docs.spring.io/spring-data/neo4j/docs/current/reference/html/)
+
 _OSM-Wiki_ -> [https://wiki.openstreetmap.org/wiki/Main_Page](https://wiki.openstreetmap.org/wiki/Main_Page)
 
 _OSM-Features_ -> [https://wiki.openstreetmap.org/wiki/DE:Map_Features](https://wiki.openstreetmap.org/wiki/DE:Map_Features)
