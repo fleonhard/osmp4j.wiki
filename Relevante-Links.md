@@ -26,5 +26,7 @@ _Eclipse Mosquitto_ -> [https://mosquitto.org/](https://mosquitto.org/)
 
 _Eclipse Mosquitto Docker_ -> [https://hub.docker.com/_/eclipse-mosquitto](https://hub.docker.com/_/eclipse-mosquitto)
 
+_Jackson Kotlin_ -> [https://github.com/FasterXML/jackson-module-kotlin](https://github.com/FasterXML/jackson-module-kotlin)
+
 ## Samples
 _Spring Kotlin MQTT_ -> [https://github.com/spring-projects/spring-integration-samples/tree/master/basic/mqtt](https://github.com/spring-projects/spring-integration-samples/tree/master/basic/mqtt)
