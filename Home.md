@@ -1,4 +1,4 @@
-OSMP4J ist ein [OpenStreetMap](https://www.openstreetmap.de/)-Daten Preprocessor für die Graph-Datenbank [Neo4j](https://neo4j.com/). Er bereitet Daten im OSM- oder XML-Formatauf zu CSV, welches mittels [CSV-Import](https://neo4j.com/developer/guide-import-csv/) in Neo4j importiert werden kann.
+OSMP4J ist ein [OpenStreetMap](https://www.openstreetmap.de/)-Daten Preprocessor für die Graph-Datenbank [Neo4j](https://neo4j.com/). Er bereitet Daten im OSM- oder XML-Format auf zu CSV, welches mittels [CSV-Import](https://neo4j.com/developer/guide-import-csv/) in Neo4j importiert werden kann.
 
 ## Projekt
 Nähere Informationen des Projekts können der in [Info](https://github.com/fherborn/osmp4j/wiki/Info) nachgelesen werden.
