@@ -1,7 +1,7 @@
 ## Host:
 
 ### Filter
-* Entgegennehmen der Bounding-Box
+* Entgegennehmen der Bounding-Box 
 * Entgegennehmen des Splitcounts (z.B 10)
 * Splitten der Bounding-Box in Subboxes
 * Task in Message-Queue für Preprocessing der Subbox erstellen
