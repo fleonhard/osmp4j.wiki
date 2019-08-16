@@ -14,7 +14,7 @@ Erhält der Host eine Rückmeldung über die *Preparation-Response-Queue*, nimmt
 Der Hosts bereitet zunächst die Daten für den nächsten Schritt auf, dem entfernen von doppelten Nodes. Hierzu geht er die bearbeiteten Dateien der Agenten durch und ordnet die enthaltenen Nodes verschiedenen Dateien zu. Hierbei enthalten die erstellten Dateien immer nur Nodes mit den selben Anfangsziffern einer ID. Dies beschleunigt die nachfolgende Arbeit der Agenten enorm.
 Nachdem er alle Dateien aufgeteilt hat speichert er diese auf dem Ftp-Server und erzeugt Aufgaben, mit jeweils einem Pfad zu einer Datei und legt diese in die *Duplicates-Request-Queue*.
 
-
+Abschließend wartet der Host wieder auf die Rückgabe aller Ergebnisse der erstellten Aufgaben. Ist dies geschehen ist die Bearbeitung abgeschlossen und der Host kann nun die finale Verarbeitung starten. Dazu kombiniert er alle Ergebnisse der Agenten und erzeugt damit zwei Dateien. Eine Datei enthält alle gefilterten Nodes und die andere alle gefilterten Ways eines Bounding-Box. Diese stellt er nun den Nutzer zum Download bereit.
 
 # Agent
 
