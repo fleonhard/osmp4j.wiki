@@ -1,4 +1,4 @@
-Dieses System arbeitet auf Basis eines *Producers (Host)* und beliebig vielen *Consumern (Agenten)*.
+Dieses System arbeitet auf Basis eines *Producers (Host)* und beliebig vielen *Consumern (Agenten)*. Dieses Kapitel beschreibt zunächst die Arbeitsschritte aus Sicht des Hosts und anschließend aus der Sicht der Agenten.
 
 # Host
 
