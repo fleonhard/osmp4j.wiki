@@ -1,1 +1,1 @@
-![](https://github.com/fherborn/osmp4j/blob/master/Untitled%20Diagram.drawio)
+![Architektur](https://raw.githubusercontent.com/fherborn/osmp4j/master/Untitled%20Diagram.drawio)
