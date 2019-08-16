@@ -1,4 +1,3 @@
-//Custom sidebar
 
 1. [Home](https://github.com/fherborn/osmp4j/wiki)
 2. [Info](https://github.com/fherborn/osmp4j/wiki/Info)
