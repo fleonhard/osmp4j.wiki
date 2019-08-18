@@ -32,7 +32,7 @@ Export der OSM-Daten von [OpenStreetMaps](https://www.openstreetmap.org/export#m
 
 ![OSM Export](img/osm-export.png)
 
-Interface zum Eingeben der Daten:
+Eingabe der Daten in OSMP4j:
 
 ![Entry Page](img/entry-page.png)
 
@@ -57,6 +57,6 @@ hat, fügt er diese zu einer finalen Datei zusammen, lädt diese auf dem FTP-Ser
 dem Nutzer einen Download link sowie die Queries zur Verfügung. Mit diesem ist der Nutzer nun in der Lage die 
 gewünschte Bounding-Box herunterzuladen und in Neo4j zu importieren. 
 
-Das Ergebnis Interface sieht wiefolgt aus:
+Ergebnis von OSMP4j:
 
 ![Entry Page](img/result-page.png)
