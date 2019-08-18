@@ -23,3 +23,10 @@ Betreuenden wissenschaftlichen Mitarbeiter und wechselten das Thema.
 Systems zur initialen Bearbeitung von OpenStreetMaps-Daten, welche im Anschluss in eine Neo4J 
 Datenbank importiert werden. Hierbei wurde angestrebt, diesen Vorgang, von einer Bearbeitungsdauer 
 von mehreren Stunden, auf einen in annehmbarer Zeit durchführbaren, Vorgang zu minimieren (< 10 min).
+
+Ziel der Bearbeitung war das:
+* dynamische Filtern von relevanten Nodes wie: Highways, Cycleways, Waterways etc.
+* Löschen der irrelevanten Nodes aus den Wegen
+* Entfernen von Duplikaten in den Nodes
+* Aufteilen der Wege in Subwege, so dass jeder Weg nur aus zwei Nodes besteht
+* Erstellung eines Neo4j-CSV-Import kompatiblen CSV-Files
