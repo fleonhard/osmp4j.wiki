@@ -3,7 +3,7 @@ Software-Engineering Master an der Th Köln. Dieses Projekt wurde im Sommersemes
 2019 von den beiden Studenten Florian Herborn und Sebastian Quast ins Leben gerufen.
 
 
-**_Motivation:_** 
+### Motivation:
 Das Projekt startete ursprünglich mit einer anderen Zielsetzung. 
 Zu Beginn, im SoSe2018, begannen die beiden Studenten mit der Idee 
 einer verteilten Verkehrssimulation auf Basis von 
@@ -19,7 +19,8 @@ Verarbeitung der Daten auf mehrere Threads und Maschinen, was perfekt zur Zielse
 *Architektur verteilter Systeme* passte. Die Studenten hielten daraufhin Rücksprache mit dem 
 Betreuenden wissenschaftlichen Mitarbeiter und wechselten das Thema. 
 
-**_Ziel:_** Ziel des Projekts war das Entwickeln eines auf mehrere Maschinen verteilten 
+### Ziel:
+Ziel des Projekts war das Entwickeln eines auf mehrere Maschinen verteilten 
 Systems zur initialen Bearbeitung von OpenStreetMaps-Daten, welche im Anschluss in eine Neo4J 
 Datenbank importiert werden. Hierbei wurde angestrebt, diesen Vorgang, von einer Bearbeitungsdauer 
 von mehreren Stunden, auf einen in annehmbarer Zeit durchführbaren, Vorgang zu minimieren (< 10 min).
