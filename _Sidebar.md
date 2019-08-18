@@ -1,6 +1,6 @@
 
 1. [Home](https://github.com/fherborn/osmp4j/wiki)
-2. [Info](https://github.com/fherborn/osmp4j/wiki/Info)
+2. [Einleitung](https://github.com/fherborn/osmp4j/wiki/Einleitung)
 3. [OSM Datenstruktur](https://github.com/fherborn/osmp4j/wiki/OpenStreetMaps-Datenstruktur)
 4. [Architekturentscheidungen](https://github.com/fherborn/osmp4j/wiki/Architekturentscheidungen)
    * [Infrastruktur](https://github.com/fherborn/osmp4j/wiki/Infrastruktur)

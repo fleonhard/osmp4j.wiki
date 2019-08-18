@@ -5,7 +5,7 @@ Anwender fertige CSV-Files zur Verfügung, die er direkt mithilfe des
 [CSV-Import](https://neo4j.com/developer/guide-import-csv/) von Neo4j importieren kann.
 
 ## Projekt
-Nähere Informationen zum Projekts können der in [Info](https://github.com/fherborn/osmp4j/wiki/Info) 
+Nähere Informationen zum Projekts können der in [Einleitung](https://github.com/fherborn/osmp4j/wiki/Einleitung) 
 nachgelesen werden.
 
 ## Entscheidungen
