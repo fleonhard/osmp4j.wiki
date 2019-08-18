@@ -2,11 +2,12 @@
 Alle Komponenten der Infrastruktur laufen in Docker und können bequem über einer 
 Docker compose file gestartet werden. 
 
-Um Host und Agents in Docker-Compose zu starten, müssen die Images mittels
+Um Host und Agents in Docker-Compose zu starten, müssen die Images aus den [Releases](https://github.com/fherborn/osmp4j/releases)
+heruntergeladen und mittels
 ```
 docker load -i <path to image tar file>
 ``` 
-geladen werden.
+in das Dockersystem importiert werden.
 Anschließend kann mithilfe des folgenden Befehls das System gestartet werden. 
 Hierbei kann dynamisch angegeben werden wie viele 
 Agenten (Consumer) für die Bearbeitung gewünscht werden.
