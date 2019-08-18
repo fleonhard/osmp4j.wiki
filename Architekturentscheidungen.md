@@ -11,18 +11,52 @@ folgenden Unterkapiteln entnommen werden:
 
 Die Architektur dieses Projekts sieht wiefolgt aus:
 
-![alt text](img/architektur.png)
+![Architektur](img/architektur.png)
 
 ## Genereller Workflow
 
-Das System bietet dem Nutzer die Möglichkeit OSM-Daten für einen durch ihn angegebenen Bereich (Bounding Box) zu verarbeiten, damit diese anschließend in eine Neo4J Datenbank importiert werden können. Dazu wird dem Nutzer nach der Bearbeitung ein Link angeboten, von dem aus er die Daten von einem FTP-Server downloaden kann. 
+Das System bietet dem Nutzer die Möglichkeit OSM-Daten für einen durch ihn angegebenen Bereich 
+(Bounding Box) zu verarbeiten, damit diese anschließend in eine Neo4J Datenbank importiert werden 
+können. Dazu wird dem Nutzer nach der Bearbeitung ein Link angeboten, von dem aus er die Daten von 
+einem FTP-Server downloaden kann. Zudem werden alle zum Import benötigten Queries dynamisch erstellt 
+und dem Nutzer "Copy and Pase fertig" angezeigt. Zudem werden Beispiel-Queries für den Einstieg in die 
+Daten angezeigt.
 
-Um den Workflow zu starten gibt der Nutzer zunächst seine gewünschte Bounding-Box an, diese kann beispielsweise über [OpenStreetMaps](https://www.openstreetmap.org/export#map=11/51.1626/7.4195) ermittelt werden. Das System, in diesem Fall der sogenannte *Host (Producer)*, nimmt diese entgegen und zerteilt sie in kleine, separat zu bearbeitende Teilaufgaben. Diese stellt er den Subsystemen, den sogennaten *Agents (Comsumern)*, über eine Request-Queue zur Verfügung. 
+Um den Workflow zu starten gibt der Nutzer zunächst seine gewünschte Bounding-Box an, diese kann 
+beispielsweise über [OpenStreetMaps](https://www.openstreetmap.org/export#map=11/51.1636/7.4103) 
+ermittelt werden. Das System, in diesem Fall der sogenannte *Host (Producer)*, nimmt diese entgegen 
+und zerteilt sie in kleine, separat zu bearbeitende Teilaufgaben. Diese stellt er den Subsystemen, 
+den sogennaten *Agents (Comsumern)*, über die Request-Preparation-Queue zur Verfügung. 
 
-Die Agents nehmen sich nun Tasks, welche jeweils eine Bounding-Box enthalten aus der Request-Queue und exportieren die Daten aus [OpenStreetMaps](https://www.openstreetmap.org/export#map=11/51.1626/7.4195) für die weitere Verarbeitung. Nach der eigentlichen Bearbeitung (*Preprocessing*) lädt jeder Agent seine Ergebnisse auf den Ftp Server und schickt den Dateipfad und weitere aufgabenspezifische Informationen über die Response-Queue an den Host zurück. In Falle eines Fehlers, wird über die Error-Queue geantwortet.
+Export der OSM-Daten von [OpenStreetMaps](https://www.openstreetmap.org/export#map=11/51.1636/7.4103):
 
-Wieder beim Host angekommen, nimmt er die Ergebnisse entgegen, verarbeitet diese und stellt neue Aufgaben in der Duplicates-Queue für die Agents zur Verfügung. Dieser Schritt entfernt doppelte Daten und ist aufgrund der Zerteilung der Daten in kleine Bereiche notwendig, da es hierbei aufgrund des Exports zu Überlappungen kommt. 
+![OSM Export](img/osm-export.png)
 
-Diese Aufgabenpakete werden ebenfalls von den Agents bearbeitet und auf die selbe Art und Weise, nur in anderen Queues, an den Host zurückgegeben.
+Interface zum Eingeben der Daten:
 
-Nachdem der Host abschließend alle Ergebnisse seiner in Auftrag gegebenen Aufgaben gesammelt hat, fügt er diese zu einer finalen Datei zusammen, lädt diese auf dem FTP-Server hoch und stellt dem Nutzer einen Download link zur Verfügung. Mit diesem ist der Nutzer nun in der Lage die gewünschte Bounding-Box herunterzuladen und in Neo4j zu importieren. 
+![Entry Page](img/entry-page.png)
+
+Die Agents nehmen sich nun Tasks, welche jeweils eine Bounding-Box enthalten aus der Request-Queue 
+und exportieren die Daten aus 
+[OpenStreetMaps](https://www.openstreetmap.org/export#map=11/51.1636/7.4103) für die weitere 
+Verarbeitung. Nach der Vorbereitung (*Preparation*) lädt jeder Agent seine Ergebnisse 
+auf den Ftp Server und schickt den Dateipfad und weitere aufgabenspezifische Informationen über die 
+Preparation-Response-Queue an den Host zurück. In Falle eines Fehlers, wird über die 
+Preparation-Error-Queue geantwortet.
+
+Wieder beim Host angekommen, nimmt er die Ergebnisse entgegen, verarbeitet diese und stellt neue
+Aufgaben in der Request-Duplicates-Queue für die Agents zur Verfügung. Dieser Schritt entfernt doppelte
+Daten und ist aufgrund der Zerteilung der Bounding-Box in kleine Bereiche notwendig, da es hierbei 
+zu Überlappungen kommt. 
+
+Diese Aufgabenpakete werden ebenfalls von den Agents bearbeitet und auf die selbe Art und Weise, 
+über die Duplicates-Response-Queue und die Duplicates-Error-Queue an den Host zurückgegeben.
+
+Nachdem der Host abschließend alle Ergebnisse seiner, in Auftrag gegebenen, Aufgaben gesammelt 
+hat, fügt er diese zu einer finalen Datei zusammen, lädt diese auf dem FTP-Server hoch und stellt 
+dem Nutzer einen Download link sowie die Queries zur Verfügung. Mit diesem ist der Nutzer nun in der Lage die 
+gewünschte Bounding-Box herunterzuladen und in Neo4j zu importieren. 
+
+Das Ergebnis Interface sieht wiefolgt aus:
+
+![Entry Page](img/result-page.png)
