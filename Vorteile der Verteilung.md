@@ -14,4 +14,6 @@ Daten problemlos in den Heap passen. Deshalb kann durch die Verteilung auf Strea
 ## Nebenläufigkeit
 Durch die Verteilung werden die einzelnen Sub-Bounding-Boxes parallel abgearbeitet. Dies führt zu einer
 signifikanten Zeitersparnis. Die genaue Zeitersparnis aufgrund der Arbeitsverteilung kann jedoch schwer gemessen
-werden, da auf einem System mit wenigen Agents der größte Zeitfaktor das OSM-Limit ist. 
+werden, da auf einem System mit wenigen Agents der größte Zeitfaktor das OSM-Limit ist. Es ist jedoch zu erwähnen,
+dass die Verarbeitung des Regierungsbezirk Köln in der ersten, nicht verteilten, Variante des Systems über **24 Stunden**
+gedauert hat. Die gleiche Art des Preprocessings dauert in dem verteilten System mit 45 Agents ca. **15 Sekunden**.
