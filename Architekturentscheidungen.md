@@ -5,7 +5,7 @@ Docker-Container.
 Eine ausführliche Beschreibung der Funktion und Aufgabe der einzelnen Komponenten kann den 
 folgenden Unterkapiteln entnommen werden:
 * [Docker](https://github.com/fherborn/osmp4j/wiki/Docker)
-* [Producer-&-Consumer](https://github.com/fherborn/osmp4j/wiki/Producer-&-Consumer)
+* [RabbitMQ](https://github.com/fherborn/osmp4j/wiki/RabbitMQ)
 * [Message-broker](https://github.com/fherborn/osmp4j/wiki/Message-broker)
 * [Datenbank](https://github.com/fherborn/osmp4j/wiki/Datenbank)
 
