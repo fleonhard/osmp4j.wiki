@@ -30,41 +30,60 @@ einem FTP-Server downloaden kann. Zudem werden alle zum Import benötigten Queri
 und dem Nutzer "Copy and Pase fertig" angezeigt. Zudem werden Beispiel-Queries für den Einstieg in die 
 Daten angezeigt.
 
+### 1. Ermitteln der Bounding Box
 Um den Workflow zu starten gibt der Nutzer zunächst seine gewünschte Bounding-Box an, diese kann 
 beispielsweise über [OpenStreetMaps](https://www.openstreetmap.org/export#map=11/51.1636/7.4103) 
-ermittelt werden. Das System, in diesem Fall der sogenannte *Host (Producer)*, nimmt diese entgegen 
-und zerteilt sie in kleine, separat zu bearbeitende Teilaufgaben. Diese stellt er den Subsystemen, 
-den sogennaten *Agents (Comsumern)*, über die Request-Preparation-Queue zur Verfügung. 
+ermittelt werden. 
 
 Export der OSM-Daten von [OpenStreetMaps](https://www.openstreetmap.org/export#map=11/51.1636/7.4103):
 
 ![OSM Export](img/osm-export.png)
 
+
+### 2. Eingabe der Bounding Box
+Anschließend werden die zuvor ermittelten Daten in das OSMP4j System übertragen.
+
 Eingabe der Daten in OSMP4j:
 
 ![Entry Page](img/entry-page.png)
 
+Das System, in diesem Fall der sogenannte *Host (Producer)*, nimmt die Bounding Box entgegen 
+und zerteilt sie in kleine, separat zu bearbeitende Teilaufgaben. Diese stellt er den Subsystemen, 
+den sogennaten *Agents (Comsumern)*, über die Request-Preparation-Queue zur Verfügung. 
+
+### 3. Vorbereitung der Subboxen
 Die Agents nehmen sich nun Tasks, welche jeweils eine Bounding-Box enthalten aus der Request-Queue 
 und exportieren die Daten aus 
 [OpenStreetMaps](https://www.openstreetmap.org/export#map=11/51.1636/7.4103) für die weitere 
-Verarbeitung. Nach der Vorbereitung (*Preparation*) lädt jeder Agent seine Ergebnisse 
+Verarbeitung. 
+
+Nach der Vorbereitung (*Preparation*) lädt jeder Agent seine Ergebnisse 
 auf den Ftp Server und schickt den Dateipfad und weitere aufgabenspezifische Informationen über die 
 Preparation-Response-Queue an den Host zurück. In Falle eines Fehlers, wird über die 
 Preparation-Error-Queue geantwortet.
 
+### 4. Entfernen von Duplikaten
+
 Wieder beim Host angekommen, nimmt er die Ergebnisse entgegen, verarbeitet diese und stellt neue
 Aufgaben in der Request-Duplicates-Queue für die Agents zur Verfügung. Dieser Schritt entfernt doppelte
 Daten und ist aufgrund der Zerteilung der Bounding-Box in kleine Bereiche notwendig, da es hierbei 
-zu Überlappungen kommt. 
+zu Überlappungen von Wegen kommt. 
 
 Diese Aufgabenpakete werden ebenfalls von den Agents bearbeitet und auf die selbe Art und Weise, 
 über die Duplicates-Response-Queue und die Duplicates-Error-Queue an den Host zurückgegeben.
 
+### 5. Kombinieren der Ergebnisse
+
 Nachdem der Host abschließend alle Ergebnisse seiner, in Auftrag gegebenen, Aufgaben gesammelt 
-hat, fügt er diese zu einer finalen Datei zusammen, lädt diese auf dem FTP-Server hoch und stellt 
+hat, fügt er diese zu finalen Datein zusammen, lädt diese auf den FTP-Server hoch und stellt 
 dem Nutzer einen Download link sowie die Queries zur Verfügung. Mit diesem ist der Nutzer nun in der Lage die 
 gewünschte Bounding-Box herunterzuladen und in Neo4j zu importieren. 
 
-Ergebnis von OSMP4j:
+### 6. Verarbeitung des Ergebnis
+
+Das Ergebnis von OSMP4j wird wiefolg dargestellt.
 
 ![Entry Page](img/result-page.png)
+
+Mit diesen Informationen kann der Anwender nun die entsprechenden Daten in seine Neo4j-Datenbank
+importieren.
