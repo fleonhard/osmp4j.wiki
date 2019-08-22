@@ -22,7 +22,7 @@ Das Zusammenspiel der einzelnen Komponenten kann wiefolgt dargestellt werden:
 
 ![Architektur](img/architektur.png)
 
-## Genereller Workflow
+## Workflow
 
 Das System bietet dem Nutzer die Möglichkeit OSM-Daten für einen durch ihn angegebenen Bereich 
 (Bounding Box) zu verarbeiten, damit diese anschließend in eine Neo4J Datenbank importiert werden 
