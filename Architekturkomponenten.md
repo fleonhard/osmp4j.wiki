@@ -22,6 +22,13 @@ Das Zusammenspiel der einzelnen Komponenten kann wiefolgt dargestellt werden:
 
 ![Architektur](img/architektur.png)
 
+### Komponenten
+* ***Host:*** Entgegennahme von Nutzereingaben und Vorbereitung sowie Verteilung von Aufgaben.
+* ***RabbitMQ:*** Übertragung und Einreihung von Aufträgen.
+* ***Agents:*** Abarbeitung von Aufträgen.
+* ***FTP:*** Speicherung und Bereitstellung von Daten.
+
+
 ## Workflow
 
 Das System bietet dem Nutzer die Möglichkeit OSM-Daten für einen durch ihn angegebenen Bereich 
