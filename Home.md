@@ -10,7 +10,7 @@ nachgelesen werden.
 
 ## Entscheidungen
 Die im Rahmen dieses Projekts getroffenen Entscheidungen können den 
-[Architekturentscheidungen](https://github.com/fherborn/osmp4j/wiki/Architekturentscheidungen) 
+[Architekturkomponenten](https://github.com/fherborn/osmp4j/wiki/Architekturkomponenten) 
 entnommen werden.
 
 ## Links

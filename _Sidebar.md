@@ -1,7 +1,7 @@
 
 1. [Home](https://github.com/fherborn/osmp4j/wiki)
 2. [Einleitung](https://github.com/fherborn/osmp4j/wiki/Einleitung)
-3. [Architekturentscheidungen](https://github.com/fherborn/osmp4j/wiki/Architekturentscheidungen)
+3. [Architekturkomponenten](https://github.com/fherborn/osmp4j/wiki/Architekturkomponenten)
    * [Docker](https://github.com/fherborn/osmp4j/wiki/Docker)
    * [RabbitMQ](https://github.com/fherborn/osmp4j/wiki/RabbitMQ)
    * [Producer & Consumer](https://github.com/fherborn/osmp4j/wiki/Producer-&-Consumer)
