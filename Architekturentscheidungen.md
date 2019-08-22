@@ -1,9 +1,10 @@
 Im Folgenden wird die Architektur des Systems näher beschreiben. Es besteht aus einem Host, Agents,
-einer Message-Queue und einem FTP-Server.
+einer Message-Queue und einem FTP-Server. Ausgeführt werden die einzelnen Komponenten in je einem
+Docker-Container.
 
 Eine ausführliche Beschreibung der Funktion und Aufgabe der einzelnen Komponenten kann den 
 folgenden Unterkapiteln entnommen werden:
-* [Infrastruktur](https://github.com/fherborn/osmp4j/wiki/Infrastruktur)
+* [Docker](https://github.com/fherborn/osmp4j/wiki/Docker)
 * [Producer-&-Consumer](https://github.com/fherborn/osmp4j/wiki/Producer-&-Consumer)
 * [Message-broker](https://github.com/fherborn/osmp4j/wiki/Message-broker)
 * [Datenbank](https://github.com/fherborn/osmp4j/wiki/Datenbank)

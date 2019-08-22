@@ -2,7 +2,7 @@
 1. [Home](https://github.com/fherborn/osmp4j/wiki)
 2. [Einleitung](https://github.com/fherborn/osmp4j/wiki/Einleitung)
 3. [Architekturentscheidungen](https://github.com/fherborn/osmp4j/wiki/Architekturentscheidungen)
-   * [Infrastruktur](https://github.com/fherborn/osmp4j/wiki/Infrastruktur)
+   * [Docker](https://github.com/fherborn/osmp4j/wiki/Docker)
    * [Message broker](https://github.com/fherborn/osmp4j/wiki/Message-broker)
    * [Producer & Consumer](https://github.com/fherborn/osmp4j/wiki/Producer-&-Consumer)
    * [Datenbank](https://github.com/fherborn/osmp4j/wiki/Datenbank)
