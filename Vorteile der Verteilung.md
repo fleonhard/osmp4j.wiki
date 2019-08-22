@@ -4,7 +4,7 @@ schnell erreicht. Dies liegt daran, dass im besten Fall jeder Agent eine eigene 
 
 ## Heap-Overflow
 Bei der ersten, nicht verteilten, Version dieses Systems, kann es bei größeren Datenmengen zu einem Heap-Overflow.
-DIes liegt daran, dass die OSM-Daten für beispielsweise den Regierungsbezierk Köln über 2GB groß sind. Die 
+Dies liegt daran, dass die OSM-Daten für beispielsweise den Regierungsbezierk Köln über 2GB groß sind. Die 
 vorherige Lösung für dieses Problem was das Verwenden von Streams beim Interpretieren der Daten. Dies jedoch ist
 ziemlich Aufwändig, da das  XML in diesem Fall manuel interpretiert werden muss. 
 
