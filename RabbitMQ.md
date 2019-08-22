@@ -1,4 +1,3 @@
-# RabbitMQ
 Als Message Broker wurde sich bei diesem System für RabbitMQ entschieden, welches einer der weit verbreitetsten open source Message Broker auf dem Mark ist und unter anderem von *T-Mobile* und *Runtastic* verwendet wird. RabbitMQ 
 übernimmt hierbei die Aufgabe der Verteilung der in Auftrag gegebenen *Nachrichten (Tasks o. Aufgaben)* 
 und basiert auf dem Advanced Message Queuing Protocol (AMQP). Hierbei ist es egal, welche 
