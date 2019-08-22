@@ -13,8 +13,19 @@ Der Befehl hierzu lautet:
 docker-compose up --scale agent=<Anzahl der gewünschten Agents>
 ```
 
-Um OSMP4j auf mehrere Systeme zu verteilen, können die Container auch einzeln gestartet werden. Dazu müssen 
-dem Container die Nutzerdaten zu einem FTP-Server sowie zu der Message Queue übergeben werden:
+Um OSMP4j auf mehrere Systeme zu verteilen, können die Container auch einzeln gestartet werden. Dazu gibt können
+die Einzel-Compose Files unter [Releases](https://github.com/fherborn/osmp4j/releases) geladen und mittels:
+```
+docker-compose -f docker-compose-host.yaml up
+```
+oder
+```
+docker-compose -f docker-compose-agent.yaml up --scale agent=<Anzahl der gewünschten Agents>
+```
+gestartet werden.
+
+Um Host und/oder Agent ohne Docker-Compose zu starten, können folgende Befehle verwendet werden. Zudem muss den Agents
+der FTP-Host + Credentials sowie der RabbitMQ-Host +  Credentials mitgeteilt werden.
 
 _*Agent:*_
 ```
