@@ -1,4 +1,3 @@
-# Docker
 Alle Komponenten der Infrastruktur laufen in Docker und können bequem über einer 
 Docker compose file gestartet werden. 
 
