@@ -7,7 +7,7 @@ Eine ausführliche Beschreibung der Funktion und Aufgabe der einzelnen Komponent
 folgenden Unterkapiteln entnommen werden:
 * [Docker](https://github.com/fherborn/osmp4j/wiki/Docker)
 * [RabbitMQ](https://github.com/fherborn/osmp4j/wiki/RabbitMQ)
-* [Host-&-Agenten](https://github.com/fherborn/osmp4j/wiki/Host-&-Agenten)
+* [Host & Agenten](https://github.com/fherborn/osmp4j/wiki/Host-&-Agenten)
 * [Neo4j](https://github.com/fherborn/osmp4j/wiki/Neo4j)
 * [FTP](https://github.com/fherborn/osmp4j/wiki/FTP)
 
