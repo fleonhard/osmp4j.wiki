@@ -7,5 +7,6 @@
    * [Host & Agenten](https://github.com/fherborn/osmp4j/wiki/Host-&-Agenten)
    * [FTP](https://github.com/fherborn/osmp4j/wiki/FTP)
 4. [Neo4j](https://github.com/fherborn/osmp4j/wiki/Neo4j)
+4. [Vorteile der Verteilung](https://github.com/fherborn/osmp4j/wiki/Vorteile-der-Verteilung)
 5. [Relevante-Links](https://github.com/fherborn/osmp4j/wiki/Relevante-Links)
 6. [Notizen](https://github.com/fherborn/osmp4j/wiki/Notizen)

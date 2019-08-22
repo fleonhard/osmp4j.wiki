@@ -13,6 +13,10 @@ Die im Rahmen dieses Projekts getroffenen Entscheidungen können den
 [Architekturkomponenten](https://github.com/fherborn/osmp4j/wiki/Architekturkomponenten) 
 entnommen werden.
 
+## Vorteile der Verteilung
+Die Vorteile der Verteilung auf mehrere Systeme können den 
+[Vorteilen der Verteilung](https://github.com/fherborn/osmp4j/wiki/Vorteile-der-Verteilung) entnommen werden.
+
 ## Links
 Weitere Informationen zu den genutzten Ressourcen können den verlinkten Seiten unter 
 [Relevante Links](https://github.com/fherborn/osmp4j/wiki/Relevante-Links) entnommen werden.
