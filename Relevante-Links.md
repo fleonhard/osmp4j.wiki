@@ -19,6 +19,3 @@ _Spring_ -> [https://spring.io/](https://spring.io/)
 _Jackson Kotlin_ -> [https://github.com/FasterXML/jackson-module-kotlin](https://github.com/FasterXML/jackson-module-kotlin)
 
 _RabbitMQ_ -> [https://www.rabbitmq.com/getstarted.html](https://www.rabbitmq.com/getstarted.html)
-
-## Samples
-_Spring Kotlin MQTT_ -> [https://github.com/spring-projects/spring-integration-samples/tree/master/basic/mqtt](https://github.com/spring-projects/spring-integration-samples/tree/master/basic/mqtt)
