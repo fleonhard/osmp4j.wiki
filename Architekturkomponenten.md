@@ -41,7 +41,11 @@ Export der OSM-Daten von [OpenStreetMaps](https://www.openstreetmap.org/export#m
 
 
 ### 2. Eingabe der Bounding Box
-Anschließend werden die zuvor ermittelten Daten in das OSMP4j System übertragen.
+Anschließend werden die zuvor ermittelten Daten in das OSMP4j System übertragen. Hierzu werden die 
+linke, rechte, obere und untere Grenze der Bounding Box eingetragen. Außerdem kann angegeben werden,
+welche Nodes (Knoten aus dem OSM-System) extrahiert werden sollen. Um beispielsweise aussschließlich 
+Highways zu exportieren, setzt man das entsprechende Häkchen. Dann Exportiert das System alle Highways
+und ergänz diese lediglich durch Start- und End-Punkte von Wegen.
 
 Eingabe der Daten in OSMP4j:
 
