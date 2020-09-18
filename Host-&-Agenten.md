@@ -7,7 +7,7 @@ aus Sicht des Hosts und anschließend aus der Sicht der Agenten.
 Die Hauptaufgabe des Hosts ist es, Aufgaben für die Agenten bereitzustellen 
 und Ergebnisse zu kombinieren.
 Dazu nimmt er zunächst die durch den Nutzer angegebene Bounding-Box entgegen. 
-Diese teilt er nun in *X* Sub-Bounding-Boxen auf, um diese Sub-Boxen den Agents zur Bearbeitung
+Diese teilt er nun in *X* Sub-Bounding-Boxen auf, um diese Sub-Boxen den Agenten zur Bearbeitung
 zur Verfügung zu stellen. Zudem gibt es seitens OpenStreetMap Restriktionen bezüglich der Größe der Bounding-Box. 
 
 Im nächsten Schritt übergibt er die gesplitteten Bounding-Boxen als Aufgabe an die 
@@ -16,10 +16,10 @@ Im nächsten Schritt übergibt er die gesplitteten Bounding-Boxen als Aufgabe an
 Wenn alle Bounding-Boxen als Aufgabe an die Queue übergeben wurden, wartet der Host 
 auf Einträge in der *Preparation-Response-Queue* oder der *Preparation-Error-Queue*, 
 in der Fehlermeldungen landen. Es ist sehr wahrscheinlich, dass die *Preparation-Error-Queue* 
-mit als erstes mit Einträgen gefüllt wird, da oftmals eine weitere Restriktion der OpenStreetMaps-API 
-greift, die Überschreitung der zulässigen maximalen Anzahl von zu 
-exportierenden Nodes einer Bounding-Box (50000). In diesem Fall nimmt der Host das dafür 
-verantwortliche Request mit seiner Bounding-Box und teilt diese nochmal in zwei Bounding-Boxen auf. 
+als erstes mit Einträgen gefüllt wird, da oftmals eine weitere Restriktion der OpenStreetMaps-API 
+greift, die Überschreitung der maximal zulässigen Anzahl von, zu 
+exportierenden, Nodes einer Bounding-Box (50000). In diesem Fall nimmt der Host das dafür 
+verantwortliche Request mit seiner Bounding-Box und teilt diese noch einmal in zwei Bounding-Boxen auf. 
 Daraufhin werden diese wieder als Aufgabe in die *Preparation-Request-Queue* übergeben. 
 
 Erhält der Host eine Rückmeldung über die *Preparation-Response-Queue*, nimmt er diese entgegen 
@@ -29,28 +29,28 @@ Ist dies der Fall kann der nächste Bearbeitungsschritt starten.
 
 Der Host bereitet anschließend die Daten für das entfernen von doppelten Nodes auf. 
 Hierzu geht er die bearbeiteten Dateien der Agenten durch und gruppiert die enthaltenen Nodes nach 
-den ersten zwei Ziffern ihrer ID. Diese Gruppen werden jeweils in eigenen Dateien. 
-Dies beschleunigt die nachfolgende Arbeit der Agenten enorm. Nachdem er alle Dateien aufgeteilt 
-hat speichert er diese auf dem Ftp-Server und erzeugt Aufgaben, mit jeweils einem Pfad zu einer 
-Datei und legt diese in die *Duplicates-Request-Queue*. Die Agents haben nun die Aufgabe in jeweils einer 
-Node-Gruppe Duplikationen zu entfernen.
+den ersten zwei Ziffern ihrer ID. Diese Gruppen werden jeweils in eigenen Dateien geschrieben. 
+Dies beschleunigt die nachfolgende Arbeit der Agenten signifikant. Nachdem er alle Dateien aufgeteilt 
+hat, speichert er diese auf dem Ftp-Server und erzeugt Aufgaben mit jeweils einem Pfad zu einer 
+Datei und legt diese in die *Duplicates-Request-Queue*. Die Agents haben nun die Aufgabe, in jeweils einer 
+Node-Gruppe, Duplikationen zu entfernen.
 
 Abschließend wartet der Host wieder auf die Rückgabe aller Ergebnisse der erstellten Aufgaben. 
-Ist dies geschehen ist die Bearbeitung abgeschlossen und der Host kann nun die finale 
+Ist dies geschehen, ist die Bearbeitung abgeschlossen und der Host kann die finale 
 Verarbeitung starten. Dazu kombiniert er alle Ergebnisse der Agenten und erzeugt damit zwei Dateien. 
 Eine Datei enthält alle gefilterten Nodes und die andere alle gefilterten Ways eines Bounding-Box. 
 Diese stellt er nun den Nutzer zum Download bereit.
 
 # Agent
-Der Agent wartet seinerseits auf Verfügbare Aufgaben in der *Preparation-Request-Queue*. 
+Der Agent wartet seinerseits auf verfügbare Aufgaben in der *Preparation-Request-Queue*. 
 Für den Fall das Aufgaben verfügbar sind, bedient er sich an der Warteschlange. 
 
 Aus einer Aufgabe nimmt er sich zunächst die entsprechende Bounding-Box und schickt ein 
-Request an OpenStreetMaps, damit er die Daten Exportieren kann. Gemäß der Response 
-des OpenStreetMaps-Server ergeben sich seine weiteren Schritte.
+Request an OpenStreetMaps, damit er die Daten Exportieren kann. Gemäß des Response 
+des OpenStreetMap-Servers ergeben sich die weiteren Schritte.
 
 * Success -> Arbeit fortsetzen
-* Bad Gateway -> Bounding-Box zurück an Hosts zum weiteren Splitten
+* Bad Gateway -> Bounding-Box zurück an Host zum weiteren Splitten
 * Bandwidth exceeded-> Warten 30 sec und sende Anfrage erneut
 
 Hat der Agent eine erfolgreiche Anfrage gestellt und Daten von OpenStreetMaps zurückerhalten beginnt 
@@ -72,8 +72,7 @@ falls alle bearbeitet wurden, erhält er nun Aufgaben aus der *Duplicates-Reques
 
 Handelt es sich um eine Aufgaben aus Duplicates-Queue enthalten diese einen Pfad zu einer Datei 
 auf dem Ftp-Server, welche der Agent auf doppelte Nodes und Ways filtern soll. 
-Das Vorgehen hierbei ist recht simple. Er lädt die Datei vom Ftp-Server, entfernt alle 
-doppelten Einträge, was aufgrund der Struktur der Datei sehr schnell geht, da nur in dieser 
+Er lädt die Datei vom Ftp-Server, entfernt alle doppelten Einträge, was aufgrund der Struktur der Datei sehr schnell geht, da nur in dieser 
 Datei gesucht werden muss und speichert das Ergebnis wiederum auf dem Ftp-Server ab.
 Abschließend sendet er eine Antwort mit dem neuen Dateipfad an den Host über die 
 *Duplicates-Repsonse-Queue* und wartet auf neue Aufgaben.
