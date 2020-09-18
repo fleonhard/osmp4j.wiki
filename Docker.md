@@ -42,8 +42,8 @@ osmp4j/agent
 
 _*Host:*_
 
-Dem Host muss zusätzlich die Host-Domain/IP angegeben werden, damit er diese Information in den 
-für das Ergebnis generierten Links nutzen kann.
+Dem Host muss zusätzlich die Host-Domain/IP angegeben werden, damit er diese Information in den, 
+für das Ergebnis generierten, Links nutzen kann.
 ```
 docker create \
 -p 8080:8080 \
