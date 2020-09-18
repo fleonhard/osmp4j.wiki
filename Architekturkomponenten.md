@@ -8,7 +8,7 @@ Docker-Container.
 
 ## Aufbau
 Um einen Überblick über das System, dessen Komponenten sowie deren Zusammenspiel zu bekommen, wird im
-folgenden das System Grafisch beschrieben.
+folgenden das System grafisch beschrieben.
 
 ![Architektur](img/architektur.png)
 
@@ -19,11 +19,11 @@ folgenden das System Grafisch beschrieben.
 * ***FTP:*** Speicherung und Bereitstellung von Daten [mehr...](https://github.com/fherborn/osmp4j/wiki/FTP)
 * ***Docker:*** Ausführung der Systemkomponenten [mehr...](https://github.com/fherborn/osmp4j/wiki/Docker)
 
-Nach dem Preprocessen der Daten können diese in Neo4j Importiert werden [mehr...](https://github.com/fherborn/osmp4j/wiki/Neo4j)
+Nach dem Preprocessing der Daten können diese in Neo4j Importiert werden [mehr...](https://github.com/fherborn/osmp4j/wiki/Neo4j)
 
 ## Workflow
 
-Das System bietet dem Nutzer die Möglichkeit OSM-Daten für einen durch ihn angegebenen Bereich 
+Das System bietet dem Nutzer die Möglichkeit OSM-Daten für einen, durch ihn angegebenen, Bereich 
 (Bounding Box) zu verarbeiten, damit diese anschließend in eine Neo4J Datenbank importiert werden 
 können. Dazu wird dem Nutzer nach der Bearbeitung ein Link angeboten, von dem aus er die Daten von 
 einem FTP-Server downloaden kann. Zudem werden alle zum Import benötigten Queries dynamisch erstellt 
@@ -43,7 +43,7 @@ Export der OSM-Daten von [OpenStreetMaps](https://www.openstreetmap.org/export#m
 ### 2. Eingabe der Bounding Box
 Anschließend werden die zuvor ermittelten Daten in das OSMP4j System übertragen. Hierzu werden die 
 linke, rechte, obere und untere Grenze der Bounding Box eingetragen. Außerdem kann angegeben werden,
-welche Nodes (Knoten aus dem OSM-System) extrahiert werden sollen. Um beispielsweise aussschließlich 
+welche Nodes (Knoten aus dem OSM-System) extrahiert werden sollen. Um beispielsweise ausschließlich 
 Highways zu exportieren, setzt man das entsprechende Häkchen. Dann Exportiert das System alle Highways
 und ergänz diese lediglich durch Start- und End-Punkte von Wegen. Diese Auswahlmöglichkeiten entsprechen
 den sogenannten "Features" von Open-Street-Maps.
@@ -54,17 +54,17 @@ Eingabe der Daten in OSMP4j:
 
 Das System, in diesem Fall der sogenannte *Host (Producer)*, nimmt die Bounding Box entgegen 
 und zerteilt sie in kleine, separat zu bearbeitende Teilaufgaben. Diese stellt er den Subsystemen, 
-den sogennaten *Agents (Comsumern)*, über die Request-Preparation-Queue zur Verfügung. 
+den sogenannten *Agents (Consumern)*, über die Request-Preparation-Queue zur Verfügung. 
 
 ### 3. Vorbereitung der Subboxen
-Die Agents nehmen sich nun Tasks, welche jeweils eine Bounding-Box enthalten aus der Request-Queue 
+Die Agents nehmen sich nun Tasks, welche jeweils eine Bounding-Box enthalten, aus der Request-Queue 
 und exportieren die Daten aus 
 [OpenStreetMaps](https://www.openstreetmap.org/export#map=11/51.1636/7.4103) für die weitere 
 Verarbeitung. 
 
 Nach der Vorbereitung (*Preparation*) lädt jeder Agent seine Ergebnisse 
-auf den Ftp Server und schickt den Dateipfad und weitere aufgabenspezifische Informationen über die 
-Preparation-Response-Queue an den Host zurück. In Falle eines Fehlers, wird über die 
+auf den Ftp Server und schickt den Dateipfad und weitere aufgaben-spezifische Informationen über die 
+Preparation-Response-Queue an den Host zurück. Im Falle eines Fehlers, wird über die 
 Preparation-Error-Queue geantwortet.
 
 ### 4. Entfernen von Duplikaten
@@ -80,8 +80,8 @@ Diese Aufgabenpakete werden ebenfalls von den Agents bearbeitet und auf die selb
 ### 5. Kombinieren der Ergebnisse
 
 Nachdem der Host abschließend alle Ergebnisse seiner, in Auftrag gegebenen, Aufgaben gesammelt 
-hat, fügt er diese zu finalen Datein zusammen, lädt diese auf den FTP-Server hoch und stellt 
-dem Nutzer einen Download link sowie die Queries zur Verfügung. Mit diesem ist der Nutzer nun in der Lage die 
+hat, fügt er diese zu finalen Dateien zusammen, lädt diese auf den FTP-Server hoch und stellt 
+dem Nutzer einen Download-Link sowie die Queries zur Verfügung. Mit diesem ist der Nutzer nun in der Lage die 
 gewünschte Bounding-Box herunterzuladen und in Neo4j zu importieren. 
 
 ### 6. Verarbeitung des Ergebnis
