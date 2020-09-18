@@ -22,8 +22,8 @@ Betreuenden wissenschaftlichen Mitarbeiter und wechselten das Thema.
 ### Ziel:
 Ziel des Projekts war das Entwickeln eines auf mehrere Maschinen verteilten 
 Systems zur initialen Bearbeitung von OpenStreetMaps-Daten, welche im Anschluss in eine Neo4J 
-Datenbank importiert werden. Hierbei wurde angestrebt, diesen Vorgang, von einer Bearbeitungsdauer 
-von mehreren Stunden, auf einen in annehmbarer Zeit durchführbaren, Vorgang zu minimieren (< 10 min).
+Datenbank importiert werden. Hierbei wurde angestrebt, diesen Vorgang von einer Bearbeitungsdauer 
+mehrerer Stunden, auf einen in annehmbarer Zeit durchführbaren Vorgang zu minimieren (< 10 min).
 
 Ziel der Bearbeitung war das:
 * dynamische Filtern von relevanten Nodes wie: Highways, Cycleways, Waterways etc.
