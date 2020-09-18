@@ -1,5 +1,5 @@
 Als Message Broker wurde sich bei diesem System für RabbitMQ entschieden, welches einer der weit verbreitetsten open source Message Broker auf dem Mark ist und unter anderem von *T-Mobile* und *Runtastic* verwendet wird. RabbitMQ 
-übernimmt hierbei die Aufgabe der Verteilung der in Auftrag gegebenen *Nachrichten (Tasks o. Aufgaben)* 
+übernimmt hierbei die Aufgabe der Verteilung der, in Auftrag gegebenen, *Nachrichten (Tasks o. Aufgaben)* 
 und basiert auf dem Advanced Message Queuing Protocol (AMQP). Hierbei ist es egal, welche 
 Programmiersprache Producer und Consumer sprechen.
 
@@ -18,7 +18,7 @@ In diesem System kommen die folgenden Queues zum Einsatz:
 
 * ***Preparation-Request-Queue:*** Enthält Aufgaben zur Vorbereitung von Bounding Boxes.
 * ***Preparation-Response-Queue:*** Enthält Antworten auf die Vorbereitung.
-* ***Preparation-Error-Queue:*** Enthält Fehler, die während der Vorbereitungs entstanden sind.
+* ***Preparation-Error-Queue:*** Enthält Fehler, die während der Vorbereitung entstanden sind.
 * ***Duplicates-Request-Queue:*** Enthält Aufgaben zur Entfernung von Duplikaten aus Files.
-* ***Duplicates-Response-Queue:*** Enthält Antworten auf die entfernung von Duplikaten.
-* ***Duplicates-Error-Queue:*** Enthält Fehler, die während der Entferungung von Duplikaten entstanden sind.
+* ***Duplicates-Response-Queue:*** Enthält Antworten auf die Entfernung von Duplikaten.
+* ***Duplicates-Error-Queue:*** Enthält Fehler, die während der Entfernung von Duplikaten entstanden sind.
